@@ -8,6 +8,7 @@
   </p>
 
   <p>
+    <a href="https://www.linkedin.com/in/otavio-lima-de-medeiros">LinkedIn</a> ·
     <a href="https://otavio-portfolio.pages.dev/">Portfólio</a> ·
     <a href="https://github.com/otavio2019?tab=repositories">Projetos</a> ·
     <a href="https://www.instagram.com/otavio_cjiii/">Instagram</a>
@@ -27,12 +28,18 @@ Atualmente, estou aprofundando meus conhecimentos em **TypeScript, React, Next.j
 - Gosto de transformar requisitos em produtos funcionais e bem organizados.
 - Aprendo continuamente por meio de projetos práticos.
 
-## Projetos em destaque
+## Projetos centrais
 
-- [**Portfólio pessoal**](https://otavio-portfolio.pages.dev/) — apresentação profissional e seleção dos meus principais projetos.
+Estes são os projetos que melhor representam meu trabalho atualmente:
+
+- [**CIDUP**](https://github.com/otavio2019/cidup) — projeto central em desenvolvimento.
+- [**CITI-DE**](https://github.com/otavio2019/CITI-DE) — repaginação de interface institucional com foco em experiência do usuário. [Acessar aplicação](https://citi-de.vercel.app/).
+- [**Otávio Portfólio**](https://github.com/otavio2019/otavio-portfolio) — meu portfólio pessoal e profissional. [Ver versão online](https://otavio-portfolio.pages.dev/).
+
+## Outros projetos em destaque
+
 - [**Postural Check**](https://github.com/otavio2019/Postural-Check) — análise postural com imagens ou vídeos e visão computacional.
 - [**LojaTech**](https://lojateachpowerbi.vercel.app) — gestão de produtos, clientes e vendas com autenticação e dashboard.
-- [**CITI-DE**](https://citi-de.vercel.app) — repaginação de interface institucional com foco em experiência do usuário.
 - [**Ficha GURPS 4e**](https://github.com/otavio2019/ficha-gurps-4e) — ficha digital interativa com catálogo, colaboração e sincronização.
 - [**declara-o**](https://github.com/otavio2019/declara-o) — criação de declarações e experiências personalizadas.
 
@@ -84,6 +91,9 @@ Se você quiser trocar uma ideia sobre desenvolvimento web, tecnologia, RPG ou c
 <p>
   <a href="https://github.com/otavio2019">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/otavio-lima-de-medeiros">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/otavio_cjiii/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
